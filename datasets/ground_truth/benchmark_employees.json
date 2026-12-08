@@ -1,0 +1,89 @@
+{
+  "dataset": "benchmark_employees.csv",
+  "domain": "Employee records",
+  "original_row_count": 21,
+  "expected_row_count": 20,
+  "expected_cell_changes": [
+    {
+      "row_index": 1,
+      "column": "department",
+      "original_value": "engineering",
+      "expected_value": "Engineering",
+      "reason": "Case-insensitive department labels"
+    },
+    {
+      "row_index": 2,
+      "column": "department",
+      "original_value": " HR ",
+      "expected_value": "HR",
+      "reason": "Unnecessary surrounding whitespace"
+    },
+    {
+      "row_index": 10,
+      "column": "joining_date",
+      "original_value": "2022/10/14",
+      "expected_value": "2022-10-14",
+      "reason": "Unambiguous year-month-day normalization"
+    }
+  ],
+  "expected_row_removals": [
+    {
+      "row_index": 20,
+      "duplicate_of": 3,
+      "reason": "Identical duplicate of a uniquely identified employee"
+    }
+  ],
+  "protected_cases": [
+    {
+      "row_indices": [7],
+      "column": "monthly_salary",
+      "reason": "Legitimate senior management salary"
+    },
+    {
+      "row_indices": [
+        0, 1, 2, 3, 4, 6, 7, 8, 9,
+        10, 12, 13, 14, 15, 16, 17, 18
+      ],
+      "column": "termination_date",
+      "reason": "Active employees have no termination date"
+    }
+  ],
+  "expected_decisions": [
+    {
+      "issue_type": "duplicate_record",
+      "column": null,
+      "subtype": null,
+      "decision": "AUTO_FIX"
+    },
+    {
+      "issue_type": "whitespace",
+      "column": "department",
+      "subtype": null,
+      "decision": "AUTO_FIX"
+    },
+    {
+      "issue_type": "inconsistent_category",
+      "column": "department",
+      "subtype": null,
+      "decision": "AUTO_FIX"
+    },
+    {
+      "issue_type": "inconsistent_format",
+      "column": "joining_date",
+      "subtype": "mixed_formats",
+      "decision": "AUTO_FIX"
+    },
+    {
+      "issue_type": "missing_value",
+      "column": "termination_date",
+      "subtype": null,
+      "decision": "PRESERVE"
+    },
+    {
+      "issue_type": "numerical_anomaly",
+      "column": "monthly_salary",
+      "subtype": "iqr_outlier",
+      "decision": "PRESERVE"
+    }
+  ]
+}

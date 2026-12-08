@@ -1,0 +1,21 @@
+product_id,product_name,category,supplier_code,supplier_region,stock_quantity,unit_price,last_restock_date
+P001,Wireless Mouse,Electronics,S01,West,120,599,2026-11-01
+P002,Keyboard,electronics,S01,West,85,1299,2026-11-02
+P003,USB Cable, Electronics ,S01,,200,199,2026-11-03
+P004,Notebook,Stationery,S02,North,150,80,2026-11-04
+P005,Pen,Stationery,S02,North,300,20,2026-11-05
+P006,Desk Lamp,Electronics,S01,West,0,899,2026-11-06
+P007,Office Chair,Furniture,S03,South,45,4500,2026-11-07
+P008,Study Table,Furniture,S03,,30,6500,2026-11-08
+P009,Marker,Stationery,S02,North,180,50,2026-11-09
+P010,Headphones,Electronics,S01,West,90,1499,2026/11/10
+P011,Bookshelf,Furniture,S03,South,25,3200,2026-11-11
+P012,Paper Clips,Stationery,S02,North,10000,10,2026-11-12
+P013,Monitor,Electronics,S01,West,60,8999,2026-11-13
+P014,Folder,Stationery,S02,North,140,45,2026-11-14
+P015,Stool,Furniture,S03,South,40,1200,2026-11-15
+P016,Webcam,Electronics,S01,West,75,2499,2026-11-16
+P017,Stapler,Stationery,S02,North,110,150,2026-11-17
+P018,Cabinet,Furniture,S03,South,20,5500,2026-11-18
+P019,Charger,Electronics,S01,West,95,"1,499",2026-11-19
+P020,Whiteboard,Stationery,S02,North,55,750,2026-11-20

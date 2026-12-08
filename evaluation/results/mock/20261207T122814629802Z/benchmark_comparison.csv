@@ -1,0 +1,9 @@
+dataset,system,benchmark_mode,elapsed_seconds,required_cell_corrections,modified_cells,correct_cell_corrections,incorrect_cell_modifications,unresolved_cell_errors,cell_correction_precision,cell_correction_recall,original_rows,cleaned_rows,required_row_removals,actual_row_removals,correct_row_removals,incorrect_row_removals,unresolved_row_errors,row_removal_precision,row_removal_recall,protected_cells,protected_cells_preserved,protected_cells_violated,protected_cell_preservation_rate,valid_cells,valid_cells_preserved,valid_cells_violated,valid_cell_preservation_rate,required_errors,resolved_errors,unresolved_errors,autonomous_error_resolution_rate,agent_status,agent_decision_accuracy
+benchmark_ecommerce,baseline,mock,0.0329,2,24,2,22,0,8.33,100.0,21,20,1,1,1,0,0,100.0,100.0,22,0,22,0.0,98,76,22,77.55,3,3,0,100.0,,
+benchmark_ecommerce,contextclean,mock,0.0698,2,1,1,0,1,100.0,50.0,21,21,1,0,0,0,1,,0.0,22,22,0,100.0,98,98,0,100.0,3,1,2,33.33,completed,33.33
+benchmark_inventory,baseline,mock,0.0438,6,10,4,6,2,40.0,66.67,20,20,0,0,0,0,0,,,3,1,2,33.33,154,150,4,97.4,6,4,2,66.67,,
+benchmark_inventory,contextclean,mock,0.1065,6,1,1,0,5,100.0,16.67,20,20,0,0,0,0,0,,,3,3,0,100.0,154,154,0,100.0,6,1,5,16.67,completed,16.67
+benchmark_employees,baseline,mock,0.03,3,21,3,18,0,14.29,100.0,21,20,1,1,1,0,0,100.0,100.0,18,0,18,0.0,117,99,18,84.62,4,4,0,100.0,,
+benchmark_employees,contextclean,mock,0.0746,3,1,1,0,2,100.0,33.33,21,21,1,0,0,0,1,,0.0,18,18,0,100.0,117,117,0,100.0,4,1,3,25.0,completed,16.67
+OVERALL,baseline,mock,0.1067,11,55,9,46,2,16.36,81.82,62,60,2,2,2,0,0,100.0,100.0,43,1,42,2.33,369,325,44,88.08,13,11,2,84.62,,
+OVERALL,contextclean,mock,0.2509,11,3,3,0,8,100.0,27.27,62,62,2,0,0,0,2,,0.0,43,43,0,100.0,369,369,0,100.0,13,3,10,23.08,completed,22.22

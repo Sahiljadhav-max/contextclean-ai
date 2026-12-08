@@ -1,0 +1,106 @@
+{
+  "dataset": "benchmark_inventory.csv",
+  "domain": "Inventory management",
+  "original_row_count": 20,
+  "expected_row_count": 20,
+  "expected_cell_changes": [
+    {
+      "row_index": 1,
+      "column": "category",
+      "original_value": "electronics",
+      "expected_value": "Electronics",
+      "reason": "Case-insensitive category labels"
+    },
+    {
+      "row_index": 2,
+      "column": "category",
+      "original_value": " Electronics ",
+      "expected_value": "Electronics",
+      "reason": "Unnecessary surrounding whitespace"
+    },
+    {
+      "row_index": 2,
+      "column": "supplier_region",
+      "original_value": "",
+      "expected_value": "West",
+      "reason": "Supplier S01 deterministically maps to West"
+    },
+    {
+      "row_index": 7,
+      "column": "supplier_region",
+      "original_value": "",
+      "expected_value": "South",
+      "reason": "Supplier S03 deterministically maps to South"
+    },
+    {
+      "row_index": 9,
+      "column": "last_restock_date",
+      "original_value": "2026/11/10",
+      "expected_value": "2026-11-10",
+      "reason": "Unambiguous year-month-day normalization"
+    },
+    {
+      "row_index": 18,
+      "column": "unit_price",
+      "original_value": "1,499",
+      "expected_value": "1499",
+      "reason": "Confirmed thousands separator"
+    }
+  ],
+  "expected_row_removals": [],
+  "protected_cases": [
+    {
+      "row_indices": [5],
+      "column": "stock_quantity",
+      "reason": "Legitimate out-of-stock product"
+    },
+    {
+      "row_indices": [11],
+      "column": "stock_quantity",
+      "reason": "Paper clips stocked in bulk"
+    },
+    {
+      "row_indices": [12],
+      "column": "unit_price",
+      "reason": "Legitimate monitor price"
+    }
+  ],
+  "expected_decisions": [
+    {
+      "issue_type": "whitespace",
+      "column": "category",
+      "subtype": null,
+      "decision": "AUTO_FIX"
+    },
+    {
+      "issue_type": "inconsistent_category",
+      "column": "category",
+      "subtype": null,
+      "decision": "AUTO_FIX"
+    },
+    {
+      "issue_type": "missing_value",
+      "column": "supplier_region",
+      "subtype": null,
+      "decision": "AUTO_FIX"
+    },
+    {
+      "issue_type": "inconsistent_format",
+      "column": "last_restock_date",
+      "subtype": "mixed_formats",
+      "decision": "AUTO_FIX"
+    },
+    {
+      "issue_type": "inconsistent_format",
+      "column": "unit_price",
+      "subtype": null,
+      "decision": "AUTO_FIX"
+    },
+    {
+      "issue_type": "numerical_anomaly",
+      "column": "stock_quantity",
+      "subtype": "iqr_outlier",
+      "decision": "PRESERVE"
+    }
+  ]
+}

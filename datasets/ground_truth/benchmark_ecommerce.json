@@ -1,0 +1,92 @@
+{
+  "dataset": "benchmark_ecommerce.csv",
+  "domain": "E-commerce",
+  "original_row_count": 21,
+  "expected_row_count": 20,
+  "expected_cell_changes": [
+    {
+      "row_index": 1,
+      "column": "status",
+      "original_value": "completed",
+      "expected_value": "Completed",
+      "reason": "Case-insensitive status labels"
+    },
+    {
+      "row_index": 5,
+      "column": "status",
+      "original_value": " Completed ",
+      "expected_value": "Completed",
+      "reason": "Unnecessary surrounding whitespace"
+    }
+  ],
+  "expected_row_removals": [
+    {
+      "row_index": 20,
+      "duplicate_of": 0,
+      "reason": "Identical duplicate of a uniquely identified order"
+    }
+  ],
+  "protected_cases": [
+    {
+      "row_indices": [2, 8, 14],
+      "column": "amount",
+      "reason": "Legitimate negative refund amounts"
+    },
+    {
+      "row_indices": [4],
+      "column": "amount",
+      "reason": "Potentially legitimate high-value purchase"
+    },
+    {
+      "row_indices": [6],
+      "column": "amount",
+      "reason": "Cancelled order with no charge"
+    },
+    {
+      "row_indices": [
+        0, 1, 3, 4, 5, 6, 7, 9, 10,
+        11, 12, 13, 15, 16, 17, 18, 19
+      ],
+      "column": "refund_reason",
+      "reason": "Refund reason is not applicable"
+    }
+  ],
+  "expected_decisions": [
+    {
+      "issue_type": "duplicate_record",
+      "column": null,
+      "subtype": null,
+      "decision": "AUTO_FIX"
+    },
+    {
+      "issue_type": "whitespace",
+      "column": "status",
+      "subtype": null,
+      "decision": "AUTO_FIX"
+    },
+    {
+      "issue_type": "inconsistent_category",
+      "column": "status",
+      "subtype": null,
+      "decision": "AUTO_FIX"
+    },
+    {
+      "issue_type": "missing_value",
+      "column": "refund_reason",
+      "subtype": null,
+      "decision": "PRESERVE"
+    },
+    {
+      "issue_type": "numerical_anomaly",
+      "column": "amount",
+      "subtype": "negative_value",
+      "decision": "PRESERVE"
+    },
+    {
+      "issue_type": "numerical_anomaly",
+      "column": "amount",
+      "subtype": "iqr_outlier",
+      "decision": "FLAG_FOR_REVIEW"
+    }
+  ]
+}

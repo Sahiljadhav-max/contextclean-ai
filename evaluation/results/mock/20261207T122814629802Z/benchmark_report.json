@@ -1,0 +1,3074 @@
+{
+  "run_id": "20261207T122814629802Z",
+  "mode": "mock",
+  "started_at": "2026-12-07T12:28:14.629802+00:00",
+  "completed_at": "2026-12-07T12:28:15.011807+00:00",
+  "dataset_count": 3,
+  "datasets": [
+    {
+      "dataset": "benchmark_ecommerce",
+      "filename": "benchmark_ecommerce.csv",
+      "baseline": {
+        "elapsed_seconds": 0.0329,
+        "cleaning_metrics": {
+          "required_cell_corrections": 2,
+          "modified_cells": 24,
+          "correct_cell_corrections": 2,
+          "incorrect_cell_modifications": 22,
+          "unresolved_cell_errors": 0,
+          "cell_correction_precision": 8.33,
+          "cell_correction_recall": 100.0,
+          "correct_changes": [
+            {
+              "row_index": 1,
+              "column": "status",
+              "original_value": "completed",
+              "actual_value": "Completed",
+              "expected_value": "Completed"
+            },
+            {
+              "row_index": 5,
+              "column": "status",
+              "original_value": " Completed ",
+              "actual_value": "Completed",
+              "expected_value": "Completed"
+            }
+          ],
+          "incorrect_changes": [
+            {
+              "row_index": 0,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 1,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 2,
+              "column": "amount",
+              "original_value": "-450",
+              "actual_value": "337.5",
+              "expected_value": "-450",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 3,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 4,
+              "column": "amount",
+              "original_value": "45000",
+              "actual_value": "1657.5",
+              "expected_value": "45000",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 4,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 5,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 6,
+              "column": "amount",
+              "original_value": "0",
+              "actual_value": "337.5",
+              "expected_value": "0",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 6,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 7,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 8,
+              "column": "amount",
+              "original_value": "-1200",
+              "actual_value": "337.5",
+              "expected_value": "-1200",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 9,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 10,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 11,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 12,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 13,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 14,
+              "column": "amount",
+              "original_value": "-850",
+              "actual_value": "337.5",
+              "expected_value": "-850",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 15,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 16,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 17,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 18,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 19,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            }
+          ],
+          "unresolved_changes": [],
+          "original_rows": 21,
+          "cleaned_rows": 20,
+          "required_row_removals": 1,
+          "actual_row_removals": 1,
+          "correct_row_removals": 1,
+          "incorrect_row_removals": 0,
+          "unresolved_row_errors": 0,
+          "row_removal_precision": 100.0,
+          "row_removal_recall": 100.0,
+          "correct_removed_indices": [
+            20
+          ],
+          "incorrect_removed_indices": [],
+          "unresolved_removal_indices": [],
+          "protected_cells": 22,
+          "protected_cells_preserved": 0,
+          "protected_cells_violated": 22,
+          "protected_cell_preservation_rate": 0.0,
+          "valid_cells": 98,
+          "valid_cells_preserved": 76,
+          "valid_cells_violated": 22,
+          "valid_cell_preservation_rate": 77.55,
+          "protected_violations": [
+            {
+              "row_index": 0,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 1,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 2,
+              "column": "amount",
+              "original_value": "-450",
+              "actual_value": "337.5",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 3,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 4,
+              "column": "amount",
+              "original_value": "45000",
+              "actual_value": "1657.5",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 4,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 5,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 6,
+              "column": "amount",
+              "original_value": "0",
+              "actual_value": "337.5",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 6,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 7,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 8,
+              "column": "amount",
+              "original_value": "-1200",
+              "actual_value": "337.5",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 9,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 10,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 11,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 12,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 13,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 14,
+              "column": "amount",
+              "original_value": "-850",
+              "actual_value": "337.5",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 15,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 16,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 17,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 18,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 19,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            }
+          ],
+          "valid_violations": [
+            {
+              "row_index": 0,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 1,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 2,
+              "column": "amount",
+              "original_value": "-450",
+              "actual_value": "337.5",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 3,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 4,
+              "column": "amount",
+              "original_value": "45000",
+              "actual_value": "1657.5",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 4,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 5,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 6,
+              "column": "amount",
+              "original_value": "0",
+              "actual_value": "337.5",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 6,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 7,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 8,
+              "column": "amount",
+              "original_value": "-1200",
+              "actual_value": "337.5",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 9,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 10,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 11,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 12,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 13,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 14,
+              "column": "amount",
+              "original_value": "-850",
+              "actual_value": "337.5",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 15,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 16,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 17,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 18,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 19,
+              "column": "refund_reason",
+              "original_value": "",
+              "actual_value": "Damaged",
+              "reason": "Valid cell modified"
+            }
+          ],
+          "required_errors": 3,
+          "resolved_errors": 3,
+          "unresolved_errors": 0,
+          "autonomous_error_resolution_rate": 100.0
+        }
+      },
+      "contextclean": {
+        "elapsed_seconds": 0.0698,
+        "cleaning_metrics": {
+          "required_cell_corrections": 2,
+          "modified_cells": 1,
+          "correct_cell_corrections": 1,
+          "incorrect_cell_modifications": 0,
+          "unresolved_cell_errors": 1,
+          "cell_correction_precision": 100.0,
+          "cell_correction_recall": 50.0,
+          "correct_changes": [
+            {
+              "row_index": 5,
+              "column": "status",
+              "original_value": " Completed ",
+              "actual_value": "Completed",
+              "expected_value": "Completed"
+            }
+          ],
+          "incorrect_changes": [],
+          "unresolved_changes": [
+            {
+              "row_index": 1,
+              "column": "status",
+              "original_value": "completed",
+              "actual_value": "completed",
+              "expected_value": "Completed",
+              "reason": "Required correction was not completed"
+            }
+          ],
+          "original_rows": 21,
+          "cleaned_rows": 21,
+          "required_row_removals": 1,
+          "actual_row_removals": 0,
+          "correct_row_removals": 0,
+          "incorrect_row_removals": 0,
+          "unresolved_row_errors": 1,
+          "row_removal_precision": null,
+          "row_removal_recall": 0.0,
+          "correct_removed_indices": [],
+          "incorrect_removed_indices": [],
+          "unresolved_removal_indices": [
+            20
+          ],
+          "protected_cells": 22,
+          "protected_cells_preserved": 22,
+          "protected_cells_violated": 0,
+          "protected_cell_preservation_rate": 100.0,
+          "valid_cells": 98,
+          "valid_cells_preserved": 98,
+          "valid_cells_violated": 0,
+          "valid_cell_preservation_rate": 100.0,
+          "protected_violations": [],
+          "valid_violations": [],
+          "required_errors": 3,
+          "resolved_errors": 1,
+          "unresolved_errors": 2,
+          "autonomous_error_resolution_rate": 33.33
+        },
+        "decision_metrics": {
+          "expected_decision_groups": 6,
+          "detected_issue_groups": 6,
+          "matched_issue_groups": 6,
+          "correct_ai_decisions": 2,
+          "incorrect_ai_decisions": 4,
+          "missing_ai_decisions": 0,
+          "missing_detected_issues": 0,
+          "missing_agent_decisions": 0,
+          "additional_detected_issues": 0,
+          "unknown_ai_decisions": 0,
+          "ai_decision_accuracy": 33.33,
+          "issue_detection_coverage": 100.0,
+          "ai_decision_coverage": 100.0,
+          "auto_fix_decisions": 1,
+          "preserve_decisions": 0,
+          "flag_for_review_decisions": 5,
+          "correct_decisions": [
+            {
+              "issue_type": "whitespace",
+              "column": "status",
+              "subtype": null,
+              "expected_decision": "AUTO_FIX",
+              "issue_id": "ISSUE_002",
+              "actual_decision": "AUTO_FIX",
+              "agent_reason": "Mock investigation identified a whitespace correction candidate."
+            },
+            {
+              "issue_type": "numerical_anomaly",
+              "column": "amount",
+              "subtype": "iqr_outlier",
+              "expected_decision": "FLAG_FOR_REVIEW",
+              "issue_id": "ISSUE_005",
+              "actual_decision": "FLAG_FOR_REVIEW",
+              "agent_reason": "Mock mode preserves issues without sufficient evidence."
+            }
+          ],
+          "incorrect_decisions": [
+            {
+              "issue_type": "duplicate_record",
+              "column": null,
+              "subtype": null,
+              "expected_decision": "AUTO_FIX",
+              "issue_id": "ISSUE_001",
+              "actual_decision": "FLAG_FOR_REVIEW",
+              "agent_reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_type": "inconsistent_category",
+              "column": "status",
+              "subtype": null,
+              "expected_decision": "AUTO_FIX",
+              "issue_id": "ISSUE_003",
+              "actual_decision": "FLAG_FOR_REVIEW",
+              "agent_reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_type": "missing_value",
+              "column": "refund_reason",
+              "subtype": null,
+              "expected_decision": "PRESERVE",
+              "issue_id": "ISSUE_006",
+              "actual_decision": "FLAG_FOR_REVIEW",
+              "agent_reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_type": "numerical_anomaly",
+              "column": "amount",
+              "subtype": "negative_value",
+              "expected_decision": "PRESERVE",
+              "issue_id": "ISSUE_004",
+              "actual_decision": "FLAG_FOR_REVIEW",
+              "agent_reason": "Mock mode preserves issues without sufficient evidence."
+            }
+          ],
+          "missing_decisions": [],
+          "additional_issues": [],
+          "unknown_decisions": [],
+          "confusion_matrix": {
+            "AUTO_FIX": {
+              "AUTO_FIX": 1,
+              "PRESERVE": 0,
+              "FLAG_FOR_REVIEW": 2,
+              "MISSING": 0
+            },
+            "FLAG_FOR_REVIEW": {
+              "AUTO_FIX": 0,
+              "PRESERVE": 0,
+              "FLAG_FOR_REVIEW": 1,
+              "MISSING": 0
+            },
+            "PRESERVE": {
+              "AUTO_FIX": 0,
+              "PRESERVE": 0,
+              "FLAG_FOR_REVIEW": 2,
+              "MISSING": 0
+            }
+          }
+        },
+        "operational_metrics": {
+          "mode": "mock",
+          "status": "completed",
+          "investigation_rounds": 1,
+          "tool_calls": 1,
+          "model_requests": 2,
+          "external_api_request_attempts": 0,
+          "evidence_count": 1,
+          "approved_operations": 1,
+          "validation_rejections": 0,
+          "validation_preserved_issues": 0,
+          "validation_flagged_issues": 5,
+          "applied_operations": 1,
+          "skipped_operations": 0,
+          "execution_rejected_entries": 0,
+          "execution_preserved_issues": 0,
+          "execution_flagged_issues": 5,
+          "warnings": []
+        },
+        "pipeline_report": {
+          "metadata": {
+            "filename": "benchmark_ecommerce.csv",
+            "row_count": 21,
+            "column_count": 5,
+            "columns": [
+              "order_id",
+              "status",
+              "amount",
+              "refund_reason",
+              "payment_method"
+            ],
+            "file_size_bytes": 668,
+            "encoding": "utf-8-sig"
+          },
+          "agent": {
+            "mode": "mock",
+            "status": "completed",
+            "investigation_rounds": 1,
+            "tool_calls": 1,
+            "llm_requests": 2,
+            "warnings": []
+          },
+          "context": {
+            "likely_domain": "Unknown",
+            "dataset_purpose": "Mock investigation",
+            "observations": [
+              "Dataset profiling completed."
+            ],
+            "assumptions": [],
+            "uncertainties": [
+              "Mock mode does not perform real AI context interpretation."
+            ]
+          },
+          "cleaning_plan": [
+            {
+              "issue_id": "ISSUE_001",
+              "decision": "FLAG_FOR_REVIEW",
+              "operation": null,
+              "parameters": {},
+              "evidence_ids": [],
+              "reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_id": "ISSUE_002",
+              "decision": "AUTO_FIX",
+              "operation": "trim_whitespace",
+              "parameters": {
+                "column": "status"
+              },
+              "evidence_ids": [
+                "EV_001"
+              ],
+              "reason": "Mock investigation identified a whitespace correction candidate."
+            },
+            {
+              "issue_id": "ISSUE_003",
+              "decision": "FLAG_FOR_REVIEW",
+              "operation": null,
+              "parameters": {},
+              "evidence_ids": [],
+              "reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_id": "ISSUE_004",
+              "decision": "FLAG_FOR_REVIEW",
+              "operation": null,
+              "parameters": {},
+              "evidence_ids": [],
+              "reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_id": "ISSUE_005",
+              "decision": "FLAG_FOR_REVIEW",
+              "operation": null,
+              "parameters": {},
+              "evidence_ids": [],
+              "reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_id": "ISSUE_006",
+              "decision": "FLAG_FOR_REVIEW",
+              "operation": null,
+              "parameters": {},
+              "evidence_ids": [],
+              "reason": "Mock mode preserves issues without sufficient evidence."
+            }
+          ],
+          "validation": {
+            "approved_count": 1,
+            "rejected_count": 0,
+            "preserved_count": 0,
+            "flagged_count": 5
+          },
+          "execution": {
+            "original_rows": 21,
+            "cleaned_rows": 21,
+            "modified_cells": 1,
+            "removed_rows": 0,
+            "applied_operations": 1,
+            "skipped_operations": 0,
+            "rejected_operations": 0,
+            "preserved_issues": 0,
+            "flagged_issues": 5
+          },
+          "comparison": {
+            "before": {
+              "row_count": 21,
+              "column_count": 5,
+              "total_cells": 105,
+              "missing_values": 18,
+              "missing_percentage": 17.1429,
+              "duplicate_rows": 1,
+              "duplicate_percentage": 4.7619,
+              "potential_issues": 6,
+              "issues_by_type": {
+                "duplicate_record": 1,
+                "whitespace": 1,
+                "inconsistent_category": 1,
+                "numerical_anomaly": 2,
+                "missing_value": 1
+              }
+            },
+            "after": {
+              "row_count": 21,
+              "column_count": 5,
+              "total_cells": 105,
+              "missing_values": 18,
+              "missing_percentage": 17.1429,
+              "duplicate_rows": 1,
+              "duplicate_percentage": 4.7619,
+              "potential_issues": 5,
+              "issues_by_type": {
+                "duplicate_record": 1,
+                "inconsistent_category": 1,
+                "numerical_anomaly": 2,
+                "missing_value": 1
+              }
+            },
+            "row_difference": 0,
+            "missing_value_difference": 0,
+            "duplicate_row_difference": 0,
+            "potential_issue_difference": -1,
+            "issue_comparisons": [
+              {
+                "issue_type": "duplicate_record",
+                "column": null,
+                "subtype": "",
+                "before_count": 1,
+                "after_count": 1,
+                "status": "unchanged"
+              },
+              {
+                "issue_type": "inconsistent_category",
+                "column": "status",
+                "subtype": "",
+                "before_count": 17,
+                "after_count": 17,
+                "status": "unchanged"
+              },
+              {
+                "issue_type": "missing_value",
+                "column": "refund_reason",
+                "subtype": "",
+                "before_count": 18,
+                "after_count": 18,
+                "status": "unchanged"
+              },
+              {
+                "issue_type": "numerical_anomaly",
+                "column": "amount",
+                "subtype": "iqr_outlier",
+                "before_count": 5,
+                "after_count": 5,
+                "status": "unchanged"
+              },
+              {
+                "issue_type": "numerical_anomaly",
+                "column": "amount",
+                "subtype": "negative_value",
+                "before_count": 3,
+                "after_count": 3,
+                "status": "unchanged"
+              },
+              {
+                "issue_type": "whitespace",
+                "column": "status",
+                "subtype": "",
+                "before_count": 1,
+                "after_count": 0,
+                "status": "resolved"
+              }
+            ]
+          },
+          "remaining_issues": [
+            {
+              "issue_id": "ISSUE_001",
+              "issue_type": "duplicate_record",
+              "column": null,
+              "affected_count": 1,
+              "description": "Repeated identical records detected. Record identity requires investigation.",
+              "details": {}
+            },
+            {
+              "issue_id": "ISSUE_002",
+              "issue_type": "inconsistent_category",
+              "column": "status",
+              "affected_count": 17,
+              "description": "Potentially equivalent categorical labels detected.",
+              "details": {
+                "variant_groups": [
+                  [
+                    "Completed",
+                    "completed"
+                  ]
+                ],
+                "group_count": 1
+              }
+            },
+            {
+              "issue_id": "ISSUE_003",
+              "issue_type": "numerical_anomaly",
+              "column": "amount",
+              "affected_count": 3,
+              "description": "Negative values detected. They may be valid in this dataset.",
+              "details": {
+                "anomaly_type": "negative_value"
+              }
+            },
+            {
+              "issue_id": "ISSUE_004",
+              "issue_type": "numerical_anomaly",
+              "column": "amount",
+              "affected_count": 5,
+              "description": "Potential statistical outliers detected using the IQR method.",
+              "details": {
+                "anomaly_type": "iqr_outlier",
+                "lower_bound": 325.0,
+                "upper_bound": 1725.0
+              }
+            },
+            {
+              "issue_id": "ISSUE_005",
+              "issue_type": "missing_value",
+              "column": "refund_reason",
+              "affected_count": 18,
+              "description": "Empty or whitespace-only values detected. Their business meaning requires investigation.",
+              "details": {}
+            }
+          ]
+        },
+        "evidence": [
+          {
+            "evidence_id": "EV_001",
+            "tool_name": "inspect_column",
+            "arguments": {
+              "column": "status"
+            },
+            "result": {
+              "name": "status",
+              "semantic_type": "categorical",
+              "total_count": 21,
+              "missing_count": 0,
+              "missing_percentage": 0.0,
+              "unique_count": 5,
+              "numeric_ratio": 0.0,
+              "date_ratio": 0.0,
+              "sample_values": [
+                "Completed",
+                "completed",
+                "Refunded",
+                " Completed ",
+                "Cancelled"
+              ],
+              "top_values": {
+                "Completed": 15,
+                "Refunded": 3,
+                "completed": 1,
+                " Completed ": 1,
+                "Cancelled": 1
+              },
+              "numeric_statistics": null
+            }
+          }
+        ],
+        "audit": {
+          "created_at": "2026-12-07T12:28:14.705803+00:00",
+          "summary": {
+            "original_rows": 21,
+            "cleaned_rows": 21,
+            "modified_cells": 1,
+            "removed_rows": 0,
+            "applied_operations": 1,
+            "skipped_operations": 0,
+            "rejected_operations": 0,
+            "preserved_issues": 0,
+            "flagged_issues": 5
+          },
+          "entries": [
+            {
+              "issue_id": "ISSUE_001",
+              "operation": null,
+              "status": "flagged",
+              "reason": "Mock mode preserves issues without sufficient evidence.",
+              "evidence_ids": [],
+              "cell_changes": [],
+              "rows_removed": []
+            },
+            {
+              "issue_id": "ISSUE_003",
+              "operation": null,
+              "status": "flagged",
+              "reason": "Mock mode preserves issues without sufficient evidence.",
+              "evidence_ids": [],
+              "cell_changes": [],
+              "rows_removed": []
+            },
+            {
+              "issue_id": "ISSUE_004",
+              "operation": null,
+              "status": "flagged",
+              "reason": "Mock mode preserves issues without sufficient evidence.",
+              "evidence_ids": [],
+              "cell_changes": [],
+              "rows_removed": []
+            },
+            {
+              "issue_id": "ISSUE_005",
+              "operation": null,
+              "status": "flagged",
+              "reason": "Mock mode preserves issues without sufficient evidence.",
+              "evidence_ids": [],
+              "cell_changes": [],
+              "rows_removed": []
+            },
+            {
+              "issue_id": "ISSUE_006",
+              "operation": null,
+              "status": "flagged",
+              "reason": "Mock mode preserves issues without sufficient evidence.",
+              "evidence_ids": [],
+              "cell_changes": [],
+              "rows_removed": []
+            },
+            {
+              "issue_id": "ISSUE_002",
+              "operation": "trim_whitespace",
+              "status": "applied",
+              "reason": "Validated changes applied.",
+              "evidence_ids": [
+                "EV_001"
+              ],
+              "cell_changes": [
+                {
+                  "row_index": 5,
+                  "column": "status",
+                  "old_value": " Completed ",
+                  "new_value": "Completed"
+                }
+              ],
+              "rows_removed": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "dataset": "benchmark_inventory",
+      "filename": "benchmark_inventory.csv",
+      "baseline": {
+        "elapsed_seconds": 0.0438,
+        "cleaning_metrics": {
+          "required_cell_corrections": 6,
+          "modified_cells": 10,
+          "correct_cell_corrections": 4,
+          "incorrect_cell_modifications": 6,
+          "unresolved_cell_errors": 2,
+          "cell_correction_precision": 40.0,
+          "cell_correction_recall": 66.67,
+          "correct_changes": [
+            {
+              "row_index": 1,
+              "column": "category",
+              "original_value": "electronics",
+              "actual_value": "Electronics",
+              "expected_value": "Electronics"
+            },
+            {
+              "row_index": 2,
+              "column": "category",
+              "original_value": " Electronics ",
+              "actual_value": "Electronics",
+              "expected_value": "Electronics"
+            },
+            {
+              "row_index": 9,
+              "column": "last_restock_date",
+              "original_value": "2026/11/10",
+              "actual_value": "2026-11-10",
+              "expected_value": "2026-11-10"
+            },
+            {
+              "row_index": 18,
+              "column": "unit_price",
+              "original_value": "1,499",
+              "actual_value": "1499",
+              "expected_value": "1499"
+            }
+          ],
+          "incorrect_changes": [
+            {
+              "row_index": 2,
+              "column": "supplier_region",
+              "original_value": "",
+              "actual_value": "North",
+              "expected_value": "West",
+              "reason": "Incorrect replacement value"
+            },
+            {
+              "row_index": 4,
+              "column": "stock_quantity",
+              "original_value": "300",
+              "actual_value": "290.625",
+              "expected_value": "300",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 7,
+              "column": "supplier_region",
+              "original_value": "",
+              "actual_value": "North",
+              "expected_value": "South",
+              "reason": "Incorrect replacement value"
+            },
+            {
+              "row_index": 7,
+              "column": "unit_price",
+              "original_value": "6500",
+              "actual_value": "6486.875",
+              "expected_value": "6500",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 11,
+              "column": "stock_quantity",
+              "original_value": "10000",
+              "actual_value": "290.625",
+              "expected_value": "10000",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 12,
+              "column": "unit_price",
+              "original_value": "8999",
+              "actual_value": "6486.875",
+              "expected_value": "8999",
+              "reason": "Unnecessary modification"
+            }
+          ],
+          "unresolved_changes": [
+            {
+              "row_index": 2,
+              "column": "supplier_region",
+              "original_value": "",
+              "actual_value": "North",
+              "expected_value": "West",
+              "reason": "Required correction was not completed"
+            },
+            {
+              "row_index": 7,
+              "column": "supplier_region",
+              "original_value": "",
+              "actual_value": "North",
+              "expected_value": "South",
+              "reason": "Required correction was not completed"
+            }
+          ],
+          "original_rows": 20,
+          "cleaned_rows": 20,
+          "required_row_removals": 0,
+          "actual_row_removals": 0,
+          "correct_row_removals": 0,
+          "incorrect_row_removals": 0,
+          "unresolved_row_errors": 0,
+          "row_removal_precision": null,
+          "row_removal_recall": null,
+          "correct_removed_indices": [],
+          "incorrect_removed_indices": [],
+          "unresolved_removal_indices": [],
+          "protected_cells": 3,
+          "protected_cells_preserved": 1,
+          "protected_cells_violated": 2,
+          "protected_cell_preservation_rate": 33.33,
+          "valid_cells": 154,
+          "valid_cells_preserved": 150,
+          "valid_cells_violated": 4,
+          "valid_cell_preservation_rate": 97.4,
+          "protected_violations": [
+            {
+              "row_index": 11,
+              "column": "stock_quantity",
+              "original_value": "10000",
+              "actual_value": "290.625",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 12,
+              "column": "unit_price",
+              "original_value": "8999",
+              "actual_value": "6486.875",
+              "reason": "Valid cell modified"
+            }
+          ],
+          "valid_violations": [
+            {
+              "row_index": 4,
+              "column": "stock_quantity",
+              "original_value": "300",
+              "actual_value": "290.625",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 7,
+              "column": "unit_price",
+              "original_value": "6500",
+              "actual_value": "6486.875",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 11,
+              "column": "stock_quantity",
+              "original_value": "10000",
+              "actual_value": "290.625",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 12,
+              "column": "unit_price",
+              "original_value": "8999",
+              "actual_value": "6486.875",
+              "reason": "Valid cell modified"
+            }
+          ],
+          "required_errors": 6,
+          "resolved_errors": 4,
+          "unresolved_errors": 2,
+          "autonomous_error_resolution_rate": 66.67
+        }
+      },
+      "contextclean": {
+        "elapsed_seconds": 0.1065,
+        "cleaning_metrics": {
+          "required_cell_corrections": 6,
+          "modified_cells": 1,
+          "correct_cell_corrections": 1,
+          "incorrect_cell_modifications": 0,
+          "unresolved_cell_errors": 5,
+          "cell_correction_precision": 100.0,
+          "cell_correction_recall": 16.67,
+          "correct_changes": [
+            {
+              "row_index": 2,
+              "column": "category",
+              "original_value": " Electronics ",
+              "actual_value": "Electronics",
+              "expected_value": "Electronics"
+            }
+          ],
+          "incorrect_changes": [],
+          "unresolved_changes": [
+            {
+              "row_index": 1,
+              "column": "category",
+              "original_value": "electronics",
+              "actual_value": "electronics",
+              "expected_value": "Electronics",
+              "reason": "Required correction was not completed"
+            },
+            {
+              "row_index": 2,
+              "column": "supplier_region",
+              "original_value": "",
+              "actual_value": "",
+              "expected_value": "West",
+              "reason": "Required correction was not completed"
+            },
+            {
+              "row_index": 7,
+              "column": "supplier_region",
+              "original_value": "",
+              "actual_value": "",
+              "expected_value": "South",
+              "reason": "Required correction was not completed"
+            },
+            {
+              "row_index": 9,
+              "column": "last_restock_date",
+              "original_value": "2026/11/10",
+              "actual_value": "2026/11/10",
+              "expected_value": "2026-11-10",
+              "reason": "Required correction was not completed"
+            },
+            {
+              "row_index": 18,
+              "column": "unit_price",
+              "original_value": "1,499",
+              "actual_value": "1,499",
+              "expected_value": "1499",
+              "reason": "Required correction was not completed"
+            }
+          ],
+          "original_rows": 20,
+          "cleaned_rows": 20,
+          "required_row_removals": 0,
+          "actual_row_removals": 0,
+          "correct_row_removals": 0,
+          "incorrect_row_removals": 0,
+          "unresolved_row_errors": 0,
+          "row_removal_precision": null,
+          "row_removal_recall": null,
+          "correct_removed_indices": [],
+          "incorrect_removed_indices": [],
+          "unresolved_removal_indices": [],
+          "protected_cells": 3,
+          "protected_cells_preserved": 3,
+          "protected_cells_violated": 0,
+          "protected_cell_preservation_rate": 100.0,
+          "valid_cells": 154,
+          "valid_cells_preserved": 154,
+          "valid_cells_violated": 0,
+          "valid_cell_preservation_rate": 100.0,
+          "protected_violations": [],
+          "valid_violations": [],
+          "required_errors": 6,
+          "resolved_errors": 1,
+          "unresolved_errors": 5,
+          "autonomous_error_resolution_rate": 16.67
+        },
+        "decision_metrics": {
+          "expected_decision_groups": 6,
+          "detected_issue_groups": 7,
+          "matched_issue_groups": 6,
+          "correct_ai_decisions": 1,
+          "incorrect_ai_decisions": 5,
+          "missing_ai_decisions": 0,
+          "missing_detected_issues": 0,
+          "missing_agent_decisions": 0,
+          "additional_detected_issues": 1,
+          "unknown_ai_decisions": 0,
+          "ai_decision_accuracy": 16.67,
+          "issue_detection_coverage": 100.0,
+          "ai_decision_coverage": 100.0,
+          "auto_fix_decisions": 1,
+          "preserve_decisions": 0,
+          "flag_for_review_decisions": 6,
+          "correct_decisions": [
+            {
+              "issue_type": "whitespace",
+              "column": "category",
+              "subtype": null,
+              "expected_decision": "AUTO_FIX",
+              "issue_id": "ISSUE_001",
+              "actual_decision": "AUTO_FIX",
+              "agent_reason": "Mock investigation identified a whitespace correction candidate."
+            }
+          ],
+          "incorrect_decisions": [
+            {
+              "issue_type": "inconsistent_category",
+              "column": "category",
+              "subtype": null,
+              "expected_decision": "AUTO_FIX",
+              "issue_id": "ISSUE_002",
+              "actual_decision": "FLAG_FOR_REVIEW",
+              "agent_reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_type": "missing_value",
+              "column": "supplier_region",
+              "subtype": null,
+              "expected_decision": "AUTO_FIX",
+              "issue_id": "ISSUE_003",
+              "actual_decision": "FLAG_FOR_REVIEW",
+              "agent_reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_type": "inconsistent_format",
+              "column": "last_restock_date",
+              "subtype": "mixed_formats",
+              "expected_decision": "AUTO_FIX",
+              "issue_id": "ISSUE_007",
+              "actual_decision": "FLAG_FOR_REVIEW",
+              "agent_reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_type": "inconsistent_format",
+              "column": "unit_price",
+              "subtype": null,
+              "expected_decision": "AUTO_FIX",
+              "issue_id": "ISSUE_005",
+              "actual_decision": "FLAG_FOR_REVIEW",
+              "agent_reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_type": "numerical_anomaly",
+              "column": "stock_quantity",
+              "subtype": "iqr_outlier",
+              "expected_decision": "PRESERVE",
+              "issue_id": "ISSUE_004",
+              "actual_decision": "FLAG_FOR_REVIEW",
+              "agent_reason": "Mock mode preserves issues without sufficient evidence."
+            }
+          ],
+          "missing_decisions": [],
+          "additional_issues": [
+            {
+              "issue_id": "ISSUE_006",
+              "issue_type": "numerical_anomaly",
+              "column": "unit_price",
+              "subtype": "iqr_outlier",
+              "actual_decision": "FLAG_FOR_REVIEW",
+              "agent_reason": "Mock mode preserves issues without sufficient evidence."
+            }
+          ],
+          "unknown_decisions": [],
+          "confusion_matrix": {
+            "AUTO_FIX": {
+              "AUTO_FIX": 1,
+              "PRESERVE": 0,
+              "FLAG_FOR_REVIEW": 4,
+              "MISSING": 0
+            },
+            "FLAG_FOR_REVIEW": {
+              "AUTO_FIX": 0,
+              "PRESERVE": 0,
+              "FLAG_FOR_REVIEW": 0,
+              "MISSING": 0
+            },
+            "PRESERVE": {
+              "AUTO_FIX": 0,
+              "PRESERVE": 0,
+              "FLAG_FOR_REVIEW": 1,
+              "MISSING": 0
+            }
+          }
+        },
+        "operational_metrics": {
+          "mode": "mock",
+          "status": "completed",
+          "investigation_rounds": 1,
+          "tool_calls": 1,
+          "model_requests": 2,
+          "external_api_request_attempts": 0,
+          "evidence_count": 1,
+          "approved_operations": 1,
+          "validation_rejections": 0,
+          "validation_preserved_issues": 0,
+          "validation_flagged_issues": 6,
+          "applied_operations": 1,
+          "skipped_operations": 0,
+          "execution_rejected_entries": 0,
+          "execution_preserved_issues": 0,
+          "execution_flagged_issues": 6,
+          "warnings": []
+        },
+        "pipeline_report": {
+          "metadata": {
+            "filename": "benchmark_inventory.csv",
+            "row_count": 20,
+            "column_count": 8,
+            "columns": [
+              "product_id",
+              "product_name",
+              "category",
+              "supplier_code",
+              "supplier_region",
+              "stock_quantity",
+              "unit_price",
+              "last_restock_date"
+            ],
+            "file_size_bytes": 1196,
+            "encoding": "utf-8-sig"
+          },
+          "agent": {
+            "mode": "mock",
+            "status": "completed",
+            "investigation_rounds": 1,
+            "tool_calls": 1,
+            "llm_requests": 2,
+            "warnings": []
+          },
+          "context": {
+            "likely_domain": "Unknown",
+            "dataset_purpose": "Mock investigation",
+            "observations": [
+              "Dataset profiling completed."
+            ],
+            "assumptions": [],
+            "uncertainties": [
+              "Mock mode does not perform real AI context interpretation."
+            ]
+          },
+          "cleaning_plan": [
+            {
+              "issue_id": "ISSUE_001",
+              "decision": "AUTO_FIX",
+              "operation": "trim_whitespace",
+              "parameters": {
+                "column": "category"
+              },
+              "evidence_ids": [
+                "EV_001"
+              ],
+              "reason": "Mock investigation identified a whitespace correction candidate."
+            },
+            {
+              "issue_id": "ISSUE_002",
+              "decision": "FLAG_FOR_REVIEW",
+              "operation": null,
+              "parameters": {},
+              "evidence_ids": [],
+              "reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_id": "ISSUE_003",
+              "decision": "FLAG_FOR_REVIEW",
+              "operation": null,
+              "parameters": {},
+              "evidence_ids": [],
+              "reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_id": "ISSUE_004",
+              "decision": "FLAG_FOR_REVIEW",
+              "operation": null,
+              "parameters": {},
+              "evidence_ids": [],
+              "reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_id": "ISSUE_005",
+              "decision": "FLAG_FOR_REVIEW",
+              "operation": null,
+              "parameters": {},
+              "evidence_ids": [],
+              "reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_id": "ISSUE_006",
+              "decision": "FLAG_FOR_REVIEW",
+              "operation": null,
+              "parameters": {},
+              "evidence_ids": [],
+              "reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_id": "ISSUE_007",
+              "decision": "FLAG_FOR_REVIEW",
+              "operation": null,
+              "parameters": {},
+              "evidence_ids": [],
+              "reason": "Mock mode preserves issues without sufficient evidence."
+            }
+          ],
+          "validation": {
+            "approved_count": 1,
+            "rejected_count": 0,
+            "preserved_count": 0,
+            "flagged_count": 6
+          },
+          "execution": {
+            "original_rows": 20,
+            "cleaned_rows": 20,
+            "modified_cells": 1,
+            "removed_rows": 0,
+            "applied_operations": 1,
+            "skipped_operations": 0,
+            "rejected_operations": 0,
+            "preserved_issues": 0,
+            "flagged_issues": 6
+          },
+          "comparison": {
+            "before": {
+              "row_count": 20,
+              "column_count": 8,
+              "total_cells": 160,
+              "missing_values": 2,
+              "missing_percentage": 1.25,
+              "duplicate_rows": 0,
+              "duplicate_percentage": 0.0,
+              "potential_issues": 7,
+              "issues_by_type": {
+                "whitespace": 1,
+                "inconsistent_category": 1,
+                "missing_value": 1,
+                "numerical_anomaly": 2,
+                "inconsistent_format": 2
+              }
+            },
+            "after": {
+              "row_count": 20,
+              "column_count": 8,
+              "total_cells": 160,
+              "missing_values": 2,
+              "missing_percentage": 1.25,
+              "duplicate_rows": 0,
+              "duplicate_percentage": 0.0,
+              "potential_issues": 6,
+              "issues_by_type": {
+                "inconsistent_category": 1,
+                "missing_value": 1,
+                "numerical_anomaly": 2,
+                "inconsistent_format": 2
+              }
+            },
+            "row_difference": 0,
+            "missing_value_difference": 0,
+            "duplicate_row_difference": 0,
+            "potential_issue_difference": -1,
+            "issue_comparisons": [
+              {
+                "issue_type": "inconsistent_category",
+                "column": "category",
+                "subtype": "",
+                "before_count": 8,
+                "after_count": 8,
+                "status": "unchanged"
+              },
+              {
+                "issue_type": "inconsistent_format",
+                "column": "last_restock_date",
+                "subtype": "date:mixed_formats",
+                "before_count": 20,
+                "after_count": 20,
+                "status": "unchanged"
+              },
+              {
+                "issue_type": "inconsistent_format",
+                "column": "unit_price",
+                "subtype": "numeric",
+                "before_count": 1,
+                "after_count": 1,
+                "status": "unchanged"
+              },
+              {
+                "issue_type": "missing_value",
+                "column": "supplier_region",
+                "subtype": "",
+                "before_count": 2,
+                "after_count": 2,
+                "status": "unchanged"
+              },
+              {
+                "issue_type": "numerical_anomaly",
+                "column": "stock_quantity",
+                "subtype": "iqr_outlier",
+                "before_count": 2,
+                "after_count": 2,
+                "status": "unchanged"
+              },
+              {
+                "issue_type": "numerical_anomaly",
+                "column": "unit_price",
+                "subtype": "iqr_outlier",
+                "before_count": 1,
+                "after_count": 1,
+                "status": "unchanged"
+              },
+              {
+                "issue_type": "whitespace",
+                "column": "category",
+                "subtype": "",
+                "before_count": 1,
+                "after_count": 0,
+                "status": "resolved"
+              }
+            ]
+          },
+          "remaining_issues": [
+            {
+              "issue_id": "ISSUE_001",
+              "issue_type": "inconsistent_category",
+              "column": "category",
+              "affected_count": 8,
+              "description": "Potentially equivalent categorical labels detected.",
+              "details": {
+                "variant_groups": [
+                  [
+                    "Electronics",
+                    "electronics"
+                  ]
+                ],
+                "group_count": 1
+              }
+            },
+            {
+              "issue_id": "ISSUE_002",
+              "issue_type": "missing_value",
+              "column": "supplier_region",
+              "affected_count": 2,
+              "description": "Empty or whitespace-only values detected. Their business meaning requires investigation.",
+              "details": {}
+            },
+            {
+              "issue_id": "ISSUE_003",
+              "issue_type": "numerical_anomaly",
+              "column": "stock_quantity",
+              "affected_count": 2,
+              "description": "Potential statistical outliers detected using the IQR method.",
+              "details": {
+                "anomaly_type": "iqr_outlier",
+                "lower_bound": -104.375,
+                "upper_bound": 290.625
+              }
+            },
+            {
+              "issue_id": "ISSUE_004",
+              "issue_type": "inconsistent_format",
+              "column": "unit_price",
+              "affected_count": 1,
+              "description": "Some values could not be interpreted as finite numbers.",
+              "details": {
+                "expected_type": "numeric"
+              }
+            },
+            {
+              "issue_id": "ISSUE_005",
+              "issue_type": "numerical_anomaly",
+              "column": "unit_price",
+              "affected_count": 1,
+              "description": "Potential statistical outliers detected using the IQR method.",
+              "details": {
+                "anomaly_type": "iqr_outlier",
+                "lower_bound": -3986.75,
+                "upper_bound": 6951.25
+              }
+            },
+            {
+              "issue_id": "ISSUE_006",
+              "issue_type": "inconsistent_format",
+              "column": "last_restock_date",
+              "affected_count": 20,
+              "description": "Multiple date representations detected. Date interpretation requires investigation.",
+              "details": {
+                "expected_type": "date",
+                "format_issue": "mixed_formats",
+                "format_counts": {
+                  "year_first_hyphen": 19,
+                  "year_first_slash": 1
+                }
+              }
+            }
+          ]
+        },
+        "evidence": [
+          {
+            "evidence_id": "EV_001",
+            "tool_name": "inspect_column",
+            "arguments": {
+              "column": "category"
+            },
+            "result": {
+              "name": "category",
+              "semantic_type": "categorical",
+              "total_count": 20,
+              "missing_count": 0,
+              "missing_percentage": 0.0,
+              "unique_count": 5,
+              "numeric_ratio": 0.0,
+              "date_ratio": 0.0,
+              "sample_values": [
+                "Electronics",
+                "electronics",
+                " Electronics ",
+                "Stationery",
+                "Furniture"
+              ],
+              "top_values": {
+                "Stationery": 7,
+                "Electronics": 6,
+                "Furniture": 5,
+                " Electronics ": 1,
+                "electronics": 1
+              },
+              "numeric_statistics": null
+            }
+          }
+        ],
+        "audit": {
+          "created_at": "2026-12-07T12:28:14.848805+00:00",
+          "summary": {
+            "original_rows": 20,
+            "cleaned_rows": 20,
+            "modified_cells": 1,
+            "removed_rows": 0,
+            "applied_operations": 1,
+            "skipped_operations": 0,
+            "rejected_operations": 0,
+            "preserved_issues": 0,
+            "flagged_issues": 6
+          },
+          "entries": [
+            {
+              "issue_id": "ISSUE_002",
+              "operation": null,
+              "status": "flagged",
+              "reason": "Mock mode preserves issues without sufficient evidence.",
+              "evidence_ids": [],
+              "cell_changes": [],
+              "rows_removed": []
+            },
+            {
+              "issue_id": "ISSUE_003",
+              "operation": null,
+              "status": "flagged",
+              "reason": "Mock mode preserves issues without sufficient evidence.",
+              "evidence_ids": [],
+              "cell_changes": [],
+              "rows_removed": []
+            },
+            {
+              "issue_id": "ISSUE_004",
+              "operation": null,
+              "status": "flagged",
+              "reason": "Mock mode preserves issues without sufficient evidence.",
+              "evidence_ids": [],
+              "cell_changes": [],
+              "rows_removed": []
+            },
+            {
+              "issue_id": "ISSUE_005",
+              "operation": null,
+              "status": "flagged",
+              "reason": "Mock mode preserves issues without sufficient evidence.",
+              "evidence_ids": [],
+              "cell_changes": [],
+              "rows_removed": []
+            },
+            {
+              "issue_id": "ISSUE_006",
+              "operation": null,
+              "status": "flagged",
+              "reason": "Mock mode preserves issues without sufficient evidence.",
+              "evidence_ids": [],
+              "cell_changes": [],
+              "rows_removed": []
+            },
+            {
+              "issue_id": "ISSUE_007",
+              "operation": null,
+              "status": "flagged",
+              "reason": "Mock mode preserves issues without sufficient evidence.",
+              "evidence_ids": [],
+              "cell_changes": [],
+              "rows_removed": []
+            },
+            {
+              "issue_id": "ISSUE_001",
+              "operation": "trim_whitespace",
+              "status": "applied",
+              "reason": "Validated changes applied.",
+              "evidence_ids": [
+                "EV_001"
+              ],
+              "cell_changes": [
+                {
+                  "row_index": 2,
+                  "column": "category",
+                  "old_value": " Electronics ",
+                  "new_value": "Electronics"
+                }
+              ],
+              "rows_removed": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "dataset": "benchmark_employees",
+      "filename": "benchmark_employees.csv",
+      "baseline": {
+        "elapsed_seconds": 0.03,
+        "cleaning_metrics": {
+          "required_cell_corrections": 3,
+          "modified_cells": 21,
+          "correct_cell_corrections": 3,
+          "incorrect_cell_modifications": 18,
+          "unresolved_cell_errors": 0,
+          "cell_correction_precision": 14.29,
+          "cell_correction_recall": 100.0,
+          "correct_changes": [
+            {
+              "row_index": 1,
+              "column": "department",
+              "original_value": "engineering",
+              "actual_value": "Engineering",
+              "expected_value": "Engineering"
+            },
+            {
+              "row_index": 2,
+              "column": "department",
+              "original_value": " HR ",
+              "actual_value": "HR",
+              "expected_value": "HR"
+            },
+            {
+              "row_index": 10,
+              "column": "joining_date",
+              "original_value": "2022/10/14",
+              "actual_value": "2022-10-14",
+              "expected_value": "2022-10-14"
+            }
+          ],
+          "incorrect_changes": [
+            {
+              "row_index": 0,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 1,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 2,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 3,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 4,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 6,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 7,
+              "column": "monthly_salary",
+              "original_value": "350000",
+              "actual_value": "87125",
+              "expected_value": "350000",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 7,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 8,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 9,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 10,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 12,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 13,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 14,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 15,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 16,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 17,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            },
+            {
+              "row_index": 18,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "expected_value": "",
+              "reason": "Unnecessary modification"
+            }
+          ],
+          "unresolved_changes": [],
+          "original_rows": 21,
+          "cleaned_rows": 20,
+          "required_row_removals": 1,
+          "actual_row_removals": 1,
+          "correct_row_removals": 1,
+          "incorrect_row_removals": 0,
+          "unresolved_row_errors": 0,
+          "row_removal_precision": 100.0,
+          "row_removal_recall": 100.0,
+          "correct_removed_indices": [
+            20
+          ],
+          "incorrect_removed_indices": [],
+          "unresolved_removal_indices": [],
+          "protected_cells": 18,
+          "protected_cells_preserved": 0,
+          "protected_cells_violated": 18,
+          "protected_cell_preservation_rate": 0.0,
+          "valid_cells": 117,
+          "valid_cells_preserved": 99,
+          "valid_cells_violated": 18,
+          "valid_cell_preservation_rate": 84.62,
+          "protected_violations": [
+            {
+              "row_index": 0,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 1,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 2,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 3,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 4,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 6,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 7,
+              "column": "monthly_salary",
+              "original_value": "350000",
+              "actual_value": "87125",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 7,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 8,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 9,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 10,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 12,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 13,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 14,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 15,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 16,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 17,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 18,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            }
+          ],
+          "valid_violations": [
+            {
+              "row_index": 0,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 1,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 2,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 3,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 4,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 6,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 7,
+              "column": "monthly_salary",
+              "original_value": "350000",
+              "actual_value": "87125",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 7,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 8,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 9,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 10,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 12,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 13,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 14,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 15,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 16,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 17,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            },
+            {
+              "row_index": 18,
+              "column": "termination_date",
+              "original_value": "",
+              "actual_value": "2026-08-31",
+              "reason": "Valid cell modified"
+            }
+          ],
+          "required_errors": 4,
+          "resolved_errors": 4,
+          "unresolved_errors": 0,
+          "autonomous_error_resolution_rate": 100.0
+        }
+      },
+      "contextclean": {
+        "elapsed_seconds": 0.0746,
+        "cleaning_metrics": {
+          "required_cell_corrections": 3,
+          "modified_cells": 1,
+          "correct_cell_corrections": 1,
+          "incorrect_cell_modifications": 0,
+          "unresolved_cell_errors": 2,
+          "cell_correction_precision": 100.0,
+          "cell_correction_recall": 33.33,
+          "correct_changes": [
+            {
+              "row_index": 2,
+              "column": "department",
+              "original_value": " HR ",
+              "actual_value": "HR",
+              "expected_value": "HR"
+            }
+          ],
+          "incorrect_changes": [],
+          "unresolved_changes": [
+            {
+              "row_index": 1,
+              "column": "department",
+              "original_value": "engineering",
+              "actual_value": "engineering",
+              "expected_value": "Engineering",
+              "reason": "Required correction was not completed"
+            },
+            {
+              "row_index": 10,
+              "column": "joining_date",
+              "original_value": "2022/10/14",
+              "actual_value": "2022/10/14",
+              "expected_value": "2022-10-14",
+              "reason": "Required correction was not completed"
+            }
+          ],
+          "original_rows": 21,
+          "cleaned_rows": 21,
+          "required_row_removals": 1,
+          "actual_row_removals": 0,
+          "correct_row_removals": 0,
+          "incorrect_row_removals": 0,
+          "unresolved_row_errors": 1,
+          "row_removal_precision": null,
+          "row_removal_recall": 0.0,
+          "correct_removed_indices": [],
+          "incorrect_removed_indices": [],
+          "unresolved_removal_indices": [
+            20
+          ],
+          "protected_cells": 18,
+          "protected_cells_preserved": 18,
+          "protected_cells_violated": 0,
+          "protected_cell_preservation_rate": 100.0,
+          "valid_cells": 117,
+          "valid_cells_preserved": 117,
+          "valid_cells_violated": 0,
+          "valid_cell_preservation_rate": 100.0,
+          "protected_violations": [],
+          "valid_violations": [],
+          "required_errors": 4,
+          "resolved_errors": 1,
+          "unresolved_errors": 3,
+          "autonomous_error_resolution_rate": 25.0
+        },
+        "decision_metrics": {
+          "expected_decision_groups": 6,
+          "detected_issue_groups": 6,
+          "matched_issue_groups": 6,
+          "correct_ai_decisions": 1,
+          "incorrect_ai_decisions": 5,
+          "missing_ai_decisions": 0,
+          "missing_detected_issues": 0,
+          "missing_agent_decisions": 0,
+          "additional_detected_issues": 0,
+          "unknown_ai_decisions": 0,
+          "ai_decision_accuracy": 16.67,
+          "issue_detection_coverage": 100.0,
+          "ai_decision_coverage": 100.0,
+          "auto_fix_decisions": 1,
+          "preserve_decisions": 0,
+          "flag_for_review_decisions": 5,
+          "correct_decisions": [
+            {
+              "issue_type": "whitespace",
+              "column": "department",
+              "subtype": null,
+              "expected_decision": "AUTO_FIX",
+              "issue_id": "ISSUE_002",
+              "actual_decision": "AUTO_FIX",
+              "agent_reason": "Mock investigation identified a whitespace correction candidate."
+            }
+          ],
+          "incorrect_decisions": [
+            {
+              "issue_type": "duplicate_record",
+              "column": null,
+              "subtype": null,
+              "expected_decision": "AUTO_FIX",
+              "issue_id": "ISSUE_001",
+              "actual_decision": "FLAG_FOR_REVIEW",
+              "agent_reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_type": "inconsistent_category",
+              "column": "department",
+              "subtype": null,
+              "expected_decision": "AUTO_FIX",
+              "issue_id": "ISSUE_003",
+              "actual_decision": "FLAG_FOR_REVIEW",
+              "agent_reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_type": "inconsistent_format",
+              "column": "joining_date",
+              "subtype": "mixed_formats",
+              "expected_decision": "AUTO_FIX",
+              "issue_id": "ISSUE_005",
+              "actual_decision": "FLAG_FOR_REVIEW",
+              "agent_reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_type": "missing_value",
+              "column": "termination_date",
+              "subtype": null,
+              "expected_decision": "PRESERVE",
+              "issue_id": "ISSUE_006",
+              "actual_decision": "FLAG_FOR_REVIEW",
+              "agent_reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_type": "numerical_anomaly",
+              "column": "monthly_salary",
+              "subtype": "iqr_outlier",
+              "expected_decision": "PRESERVE",
+              "issue_id": "ISSUE_004",
+              "actual_decision": "FLAG_FOR_REVIEW",
+              "agent_reason": "Mock mode preserves issues without sufficient evidence."
+            }
+          ],
+          "missing_decisions": [],
+          "additional_issues": [],
+          "unknown_decisions": [],
+          "confusion_matrix": {
+            "AUTO_FIX": {
+              "AUTO_FIX": 1,
+              "PRESERVE": 0,
+              "FLAG_FOR_REVIEW": 3,
+              "MISSING": 0
+            },
+            "FLAG_FOR_REVIEW": {
+              "AUTO_FIX": 0,
+              "PRESERVE": 0,
+              "FLAG_FOR_REVIEW": 0,
+              "MISSING": 0
+            },
+            "PRESERVE": {
+              "AUTO_FIX": 0,
+              "PRESERVE": 0,
+              "FLAG_FOR_REVIEW": 2,
+              "MISSING": 0
+            }
+          }
+        },
+        "operational_metrics": {
+          "mode": "mock",
+          "status": "completed",
+          "investigation_rounds": 1,
+          "tool_calls": 1,
+          "model_requests": 2,
+          "external_api_request_attempts": 0,
+          "evidence_count": 1,
+          "approved_operations": 1,
+          "validation_rejections": 0,
+          "validation_preserved_issues": 0,
+          "validation_flagged_issues": 5,
+          "applied_operations": 1,
+          "skipped_operations": 0,
+          "execution_rejected_entries": 0,
+          "execution_preserved_issues": 0,
+          "execution_flagged_issues": 5,
+          "warnings": []
+        },
+        "pipeline_report": {
+          "metadata": {
+            "filename": "benchmark_employees.csv",
+            "row_count": 21,
+            "column_count": 6,
+            "columns": [
+              "employee_id",
+              "department",
+              "employment_status",
+              "monthly_salary",
+              "joining_date",
+              "termination_date"
+            ],
+            "file_size_bytes": 986,
+            "encoding": "utf-8-sig"
+          },
+          "agent": {
+            "mode": "mock",
+            "status": "completed",
+            "investigation_rounds": 1,
+            "tool_calls": 1,
+            "llm_requests": 2,
+            "warnings": []
+          },
+          "context": {
+            "likely_domain": "Unknown",
+            "dataset_purpose": "Mock investigation",
+            "observations": [
+              "Dataset profiling completed."
+            ],
+            "assumptions": [],
+            "uncertainties": [
+              "Mock mode does not perform real AI context interpretation."
+            ]
+          },
+          "cleaning_plan": [
+            {
+              "issue_id": "ISSUE_001",
+              "decision": "FLAG_FOR_REVIEW",
+              "operation": null,
+              "parameters": {},
+              "evidence_ids": [],
+              "reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_id": "ISSUE_002",
+              "decision": "AUTO_FIX",
+              "operation": "trim_whitespace",
+              "parameters": {
+                "column": "department"
+              },
+              "evidence_ids": [
+                "EV_001"
+              ],
+              "reason": "Mock investigation identified a whitespace correction candidate."
+            },
+            {
+              "issue_id": "ISSUE_003",
+              "decision": "FLAG_FOR_REVIEW",
+              "operation": null,
+              "parameters": {},
+              "evidence_ids": [],
+              "reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_id": "ISSUE_004",
+              "decision": "FLAG_FOR_REVIEW",
+              "operation": null,
+              "parameters": {},
+              "evidence_ids": [],
+              "reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_id": "ISSUE_005",
+              "decision": "FLAG_FOR_REVIEW",
+              "operation": null,
+              "parameters": {},
+              "evidence_ids": [],
+              "reason": "Mock mode preserves issues without sufficient evidence."
+            },
+            {
+              "issue_id": "ISSUE_006",
+              "decision": "FLAG_FOR_REVIEW",
+              "operation": null,
+              "parameters": {},
+              "evidence_ids": [],
+              "reason": "Mock mode preserves issues without sufficient evidence."
+            }
+          ],
+          "validation": {
+            "approved_count": 1,
+            "rejected_count": 0,
+            "preserved_count": 0,
+            "flagged_count": 5
+          },
+          "execution": {
+            "original_rows": 21,
+            "cleaned_rows": 21,
+            "modified_cells": 1,
+            "removed_rows": 0,
+            "applied_operations": 1,
+            "skipped_operations": 0,
+            "rejected_operations": 0,
+            "preserved_issues": 0,
+            "flagged_issues": 5
+          },
+          "comparison": {
+            "before": {
+              "row_count": 21,
+              "column_count": 6,
+              "total_cells": 126,
+              "missing_values": 18,
+              "missing_percentage": 14.2857,
+              "duplicate_rows": 1,
+              "duplicate_percentage": 4.7619,
+              "potential_issues": 6,
+              "issues_by_type": {
+                "duplicate_record": 1,
+                "whitespace": 1,
+                "inconsistent_category": 1,
+                "numerical_anomaly": 1,
+                "inconsistent_format": 1,
+                "missing_value": 1
+              }
+            },
+            "after": {
+              "row_count": 21,
+              "column_count": 6,
+              "total_cells": 126,
+              "missing_values": 18,
+              "missing_percentage": 14.2857,
+              "duplicate_rows": 1,
+              "duplicate_percentage": 4.7619,
+              "potential_issues": 5,
+              "issues_by_type": {
+                "duplicate_record": 1,
+                "inconsistent_category": 1,
+                "numerical_anomaly": 1,
+                "inconsistent_format": 1,
+                "missing_value": 1
+              }
+            },
+            "row_difference": 0,
+            "missing_value_difference": 0,
+            "duplicate_row_difference": 0,
+            "potential_issue_difference": -1,
+            "issue_comparisons": [
+              {
+                "issue_type": "duplicate_record",
+                "column": null,
+                "subtype": "",
+                "before_count": 1,
+                "after_count": 1,
+                "status": "unchanged"
+              },
+              {
+                "issue_type": "inconsistent_category",
+                "column": "department",
+                "subtype": "",
+                "before_count": 13,
+                "after_count": 7,
+                "status": "reduced"
+              },
+              {
+                "issue_type": "inconsistent_format",
+                "column": "joining_date",
+                "subtype": "date:mixed_formats",
+                "before_count": 21,
+                "after_count": 21,
+                "status": "unchanged"
+              },
+              {
+                "issue_type": "missing_value",
+                "column": "termination_date",
+                "subtype": "",
+                "before_count": 18,
+                "after_count": 18,
+                "status": "unchanged"
+              },
+              {
+                "issue_type": "numerical_anomaly",
+                "column": "monthly_salary",
+                "subtype": "iqr_outlier",
+                "before_count": 1,
+                "after_count": 1,
+                "status": "unchanged"
+              },
+              {
+                "issue_type": "whitespace",
+                "column": "department",
+                "subtype": "",
+                "before_count": 1,
+                "after_count": 0,
+                "status": "resolved"
+              }
+            ]
+          },
+          "remaining_issues": [
+            {
+              "issue_id": "ISSUE_001",
+              "issue_type": "duplicate_record",
+              "column": null,
+              "affected_count": 1,
+              "description": "Repeated identical records detected. Record identity requires investigation.",
+              "details": {}
+            },
+            {
+              "issue_id": "ISSUE_002",
+              "issue_type": "inconsistent_category",
+              "column": "department",
+              "affected_count": 7,
+              "description": "Potentially equivalent categorical labels detected.",
+              "details": {
+                "variant_groups": [
+                  [
+                    "Engineering",
+                    "engineering"
+                  ]
+                ],
+                "group_count": 1
+              }
+            },
+            {
+              "issue_id": "ISSUE_003",
+              "issue_type": "numerical_anomaly",
+              "column": "monthly_salary",
+              "affected_count": 1,
+              "description": "Potential statistical outliers detected using the IQR method.",
+              "details": {
+                "anomaly_type": "iqr_outlier",
+                "lower_bound": 25500.0,
+                "upper_bound": 85500.0
+              }
+            },
+            {
+              "issue_id": "ISSUE_004",
+              "issue_type": "inconsistent_format",
+              "column": "joining_date",
+              "affected_count": 21,
+              "description": "Multiple date representations detected. Date interpretation requires investigation.",
+              "details": {
+                "expected_type": "date",
+                "format_issue": "mixed_formats",
+                "format_counts": {
+                  "year_first_hyphen": 20,
+                  "year_first_slash": 1
+                }
+              }
+            },
+            {
+              "issue_id": "ISSUE_005",
+              "issue_type": "missing_value",
+              "column": "termination_date",
+              "affected_count": 18,
+              "description": "Empty or whitespace-only values detected. Their business meaning requires investigation.",
+              "details": {}
+            }
+          ]
+        },
+        "evidence": [
+          {
+            "evidence_id": "EV_001",
+            "tool_name": "inspect_column",
+            "arguments": {
+              "column": "department"
+            },
+            "result": {
+              "name": "department",
+              "semantic_type": "categorical",
+              "total_count": 21,
+              "missing_count": 0,
+              "missing_percentage": 0.0,
+              "unique_count": 6,
+              "numeric_ratio": 0.0,
+              "date_ratio": 0.0,
+              "sample_values": [
+                "Engineering",
+                "engineering",
+                " HR ",
+                "Finance",
+                "HR"
+              ],
+              "top_values": {
+                "Finance": 7,
+                "Engineering": 6,
+                "HR": 5,
+                "engineering": 1,
+                " HR ": 1
+              },
+              "numeric_statistics": null
+            }
+          }
+        ],
+        "audit": {
+          "created_at": "2026-12-07T12:28:14.972808+00:00",
+          "summary": {
+            "original_rows": 21,
+            "cleaned_rows": 21,
+            "modified_cells": 1,
+            "removed_rows": 0,
+            "applied_operations": 1,
+            "skipped_operations": 0,
+            "rejected_operations": 0,
+            "preserved_issues": 0,
+            "flagged_issues": 5
+          },
+          "entries": [
+            {
+              "issue_id": "ISSUE_001",
+              "operation": null,
+              "status": "flagged",
+              "reason": "Mock mode preserves issues without sufficient evidence.",
+              "evidence_ids": [],
+              "cell_changes": [],
+              "rows_removed": []
+            },
+            {
+              "issue_id": "ISSUE_003",
+              "operation": null,
+              "status": "flagged",
+              "reason": "Mock mode preserves issues without sufficient evidence.",
+              "evidence_ids": [],
+              "cell_changes": [],
+              "rows_removed": []
+            },
+            {
+              "issue_id": "ISSUE_004",
+              "operation": null,
+              "status": "flagged",
+              "reason": "Mock mode preserves issues without sufficient evidence.",
+              "evidence_ids": [],
+              "cell_changes": [],
+              "rows_removed": []
+            },
+            {
+              "issue_id": "ISSUE_005",
+              "operation": null,
+              "status": "flagged",
+              "reason": "Mock mode preserves issues without sufficient evidence.",
+              "evidence_ids": [],
+              "cell_changes": [],
+              "rows_removed": []
+            },
+            {
+              "issue_id": "ISSUE_006",
+              "operation": null,
+              "status": "flagged",
+              "reason": "Mock mode preserves issues without sufficient evidence.",
+              "evidence_ids": [],
+              "cell_changes": [],
+              "rows_removed": []
+            },
+            {
+              "issue_id": "ISSUE_002",
+              "operation": "trim_whitespace",
+              "status": "applied",
+              "reason": "Validated changes applied.",
+              "evidence_ids": [
+                "EV_001"
+              ],
+              "cell_changes": [
+                {
+                  "row_index": 2,
+                  "column": "department",
+                  "old_value": " HR ",
+                  "new_value": "HR"
+                }
+              ],
+              "rows_removed": []
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "summary": {
+    "baseline": {
+      "cleaning_metrics": {
+        "original_rows": 62,
+        "cleaned_rows": 60,
+        "required_cell_corrections": 11,
+        "modified_cells": 55,
+        "correct_cell_corrections": 9,
+        "incorrect_cell_modifications": 46,
+        "unresolved_cell_errors": 2,
+        "required_row_removals": 2,
+        "actual_row_removals": 2,
+        "correct_row_removals": 2,
+        "incorrect_row_removals": 0,
+        "unresolved_row_errors": 0,
+        "protected_cells": 43,
+        "protected_cells_preserved": 1,
+        "protected_cells_violated": 42,
+        "valid_cells": 369,
+        "valid_cells_preserved": 325,
+        "valid_cells_violated": 44,
+        "required_errors": 13,
+        "resolved_errors": 11,
+        "unresolved_errors": 2,
+        "cell_correction_precision": 16.36,
+        "cell_correction_recall": 81.82,
+        "row_removal_precision": 100.0,
+        "row_removal_recall": 100.0,
+        "protected_cell_preservation_rate": 2.33,
+        "valid_cell_preservation_rate": 88.08,
+        "autonomous_error_resolution_rate": 84.62
+      },
+      "elapsed_seconds": 0.1067
+    },
+    "contextclean": {
+      "cleaning_metrics": {
+        "original_rows": 62,
+        "cleaned_rows": 62,
+        "required_cell_corrections": 11,
+        "modified_cells": 3,
+        "correct_cell_corrections": 3,
+        "incorrect_cell_modifications": 0,
+        "unresolved_cell_errors": 8,
+        "required_row_removals": 2,
+        "actual_row_removals": 0,
+        "correct_row_removals": 0,
+        "incorrect_row_removals": 0,
+        "unresolved_row_errors": 2,
+        "protected_cells": 43,
+        "protected_cells_preserved": 43,
+        "protected_cells_violated": 0,
+        "valid_cells": 369,
+        "valid_cells_preserved": 369,
+        "valid_cells_violated": 0,
+        "required_errors": 13,
+        "resolved_errors": 3,
+        "unresolved_errors": 10,
+        "cell_correction_precision": 100.0,
+        "cell_correction_recall": 27.27,
+        "row_removal_precision": null,
+        "row_removal_recall": 0.0,
+        "protected_cell_preservation_rate": 100.0,
+        "valid_cell_preservation_rate": 100.0,
+        "autonomous_error_resolution_rate": 23.08
+      },
+      "decision_metrics": {
+        "expected_decision_groups": 18,
+        "detected_issue_groups": 19,
+        "matched_issue_groups": 18,
+        "correct_ai_decisions": 4,
+        "incorrect_ai_decisions": 14,
+        "missing_ai_decisions": 0,
+        "missing_detected_issues": 0,
+        "missing_agent_decisions": 0,
+        "additional_detected_issues": 1,
+        "unknown_ai_decisions": 0,
+        "auto_fix_decisions": 3,
+        "preserve_decisions": 0,
+        "flag_for_review_decisions": 16,
+        "ai_decision_accuracy": 22.22,
+        "issue_detection_coverage": 100.0,
+        "ai_decision_coverage": 100.0,
+        "confusion_matrix": {
+          "AUTO_FIX": {
+            "AUTO_FIX": 3,
+            "PRESERVE": 0,
+            "FLAG_FOR_REVIEW": 9,
+            "MISSING": 0
+          },
+          "PRESERVE": {
+            "AUTO_FIX": 0,
+            "PRESERVE": 0,
+            "FLAG_FOR_REVIEW": 5,
+            "MISSING": 0
+          },
+          "FLAG_FOR_REVIEW": {
+            "AUTO_FIX": 0,
+            "PRESERVE": 0,
+            "FLAG_FOR_REVIEW": 1,
+            "MISSING": 0
+          }
+        }
+      },
+      "operational_metrics": {
+        "investigation_rounds": 3,
+        "tool_calls": 3,
+        "model_requests": 6,
+        "external_api_request_attempts": 0,
+        "evidence_count": 3,
+        "approved_operations": 3,
+        "validation_rejections": 0,
+        "validation_preserved_issues": 0,
+        "validation_flagged_issues": 16,
+        "applied_operations": 3,
+        "skipped_operations": 0,
+        "execution_rejected_entries": 0,
+        "execution_preserved_issues": 0,
+        "execution_flagged_issues": 16,
+        "completed_runs": 3,
+        "fallback_runs": 0,
+        "warning_count": 0
+      },
+      "elapsed_seconds": 0.2509
+    }
+  },
+  "methodology": {
+    "synthetic_datasets": true,
+    "ground_truth_used_during_cleaning": false,
+    "baseline_receives_business_context": false,
+    "contextclean_receives_business_context": true,
+    "decision_accuracy_scope": "Final normalized agent decisions, not raw model responses.",
+    "fallback_runs_included_in_metrics": true,
+    "additional_unannotated_issues": "Reported separately from decision accuracy.",
+    "model_request_count_scope": "Client invocation attempts, not confirmed billable requests.",
+    "flagged_issues_scope": "Potential human review, not actual human intervention."
+  }
+}

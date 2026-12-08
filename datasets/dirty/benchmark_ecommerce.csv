@@ -1,0 +1,22 @@
+order_id,status,amount,refund_reason,payment_method
+ORD001,Completed,1200,,Card
+ORD002,completed,850,,UPI
+ORD003,Refunded,-450,Damaged,Card
+ORD004,Completed,950,,UPI
+ORD005,Completed,45000,,Card
+ORD006, Completed ,1100,,Card
+ORD007,Cancelled,0,,UPI
+ORD008,Completed,780,,UPI
+ORD009,Refunded,-1200,Wrong item,Card
+ORD010,Completed,1350,,Card
+ORD011,Completed,920,,UPI
+ORD012,Completed,1050,,Card
+ORD013,Completed,870,,UPI
+ORD014,Completed,1150,,Card
+ORD015,Refunded,-850,Defective,UPI
+ORD016,Completed,1250,,Card
+ORD017,Completed,980,,UPI
+ORD018,Completed,1400,,Card
+ORD019,Completed,890,,UPI
+ORD020,Completed,1020,,Card
+ORD001,Completed,1200,,Card

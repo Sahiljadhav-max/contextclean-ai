@@ -1,0 +1,13 @@
+order_id,status,amount,refund_reason
+001,Completed,100,
+002,completed,120,
+003,Refunded,-100,Damaged
+004,Completed,110,
+005,Completed,10000,
+006, Completed ,105,
+001,Completed,100,
+007,Cancelled,0,
+008,Completed,115,
+009,Refunded,-250,Wrong item
+010,Completed,130,
+011,Completed,125,

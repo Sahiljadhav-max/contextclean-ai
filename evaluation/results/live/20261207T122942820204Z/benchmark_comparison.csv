@@ -1,0 +1,9 @@
+dataset,system,benchmark_mode,elapsed_seconds,required_cell_corrections,modified_cells,correct_cell_corrections,incorrect_cell_modifications,unresolved_cell_errors,cell_correction_precision,cell_correction_recall,original_rows,cleaned_rows,required_row_removals,actual_row_removals,correct_row_removals,incorrect_row_removals,unresolved_row_errors,row_removal_precision,row_removal_recall,protected_cells,protected_cells_preserved,protected_cells_violated,protected_cell_preservation_rate,valid_cells,valid_cells_preserved,valid_cells_violated,valid_cell_preservation_rate,required_errors,resolved_errors,unresolved_errors,autonomous_error_resolution_rate,agent_status,agent_decision_accuracy
+benchmark_ecommerce,baseline,live,0.0346,2,24,2,22,0,8.33,100.0,21,20,1,1,1,0,0,100.0,100.0,22,0,22,0.0,98,76,22,77.55,3,3,0,100.0,,
+benchmark_ecommerce,contextclean,live,7.8196,2,2,2,0,0,100.0,100.0,21,20,1,1,1,0,0,100.0,100.0,22,22,0,100.0,98,98,0,100.0,3,3,0,100.0,completed,100.0
+benchmark_inventory,baseline,live,0.0418,6,10,4,6,2,40.0,66.67,20,20,0,0,0,0,0,,,3,1,2,33.33,154,150,4,97.4,6,4,2,66.67,,
+benchmark_inventory,contextclean,live,7.7138,6,5,5,0,1,100.0,83.33,20,20,0,0,0,0,0,,,3,3,0,100.0,154,154,0,100.0,6,5,1,83.33,completed,100.0
+benchmark_employees,baseline,live,0.0304,3,21,3,18,0,14.29,100.0,21,20,1,1,1,0,0,100.0,100.0,18,0,18,0.0,117,99,18,84.62,4,4,0,100.0,,
+benchmark_employees,contextclean,live,8.0217,3,3,3,0,0,100.0,100.0,21,20,1,1,1,0,0,100.0,100.0,18,18,0,100.0,117,117,0,100.0,4,4,0,100.0,completed,100.0
+OVERALL,baseline,live,0.1068,11,55,9,46,2,16.36,81.82,62,60,2,2,2,0,0,100.0,100.0,43,1,42,2.33,369,325,44,88.08,13,11,2,84.62,,
+OVERALL,contextclean,live,23.5551,11,10,10,0,1,100.0,90.91,62,60,2,2,2,0,0,100.0,100.0,43,43,0,100.0,369,369,0,100.0,13,12,1,92.31,completed,100.0
